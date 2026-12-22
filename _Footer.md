@@ -1,0 +1,1 @@
+SGline 公开文档 · 对齐主仓 `main@a7bede0`（`2.0-prototype`）· 协议：[APACHE2.0NC-1.0](https://github.com/iron-water/SGline/blob/main/LICENSE) · [第三方许可](https://github.com/iron-water/SGline/blob/main/THIRD-PARTY-NOTICES.md)
